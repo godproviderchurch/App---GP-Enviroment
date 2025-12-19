@@ -1,0 +1,34 @@
+# INSTRUÇÕES DE UPLOAD
+
+## 📦 Conteúdo deste Pacote
+
+### Pastas:
+1. **website/** - Arquivos do site prontos para upload na Hostinger
+2. **database/** - Contém o arquivo mágico INSTALL_V1.sql
+3. **MANUAL_INSTALACAO.md** - Manual completo
+
+## 🚀 Como Usar Este Pacote
+
+### Passo 1: Configure o Banco (Supabase)
+1. Crie um novo projeto no Supabase
+2. Vá em SQL Editor
+3. Cole e execute o conteúdo de database/INSTALL_V1.sql
+   - Ele faz TUDO de uma vez (Tabelas, Admin, Storage, Aprovação)
+
+### Passo 2: Suba o Site (Hostinger)
+1. Acesse o Gerenciador de Arquivos da Hostinger
+2. Vá até a pasta do domínio pp.godprovider.com.br
+3. Apague qualquer arquivo padrão (como index.html)
+4. Faça upload de TODOS os arquivos da pasta website/
+   - Você pode compactar a pasta em .zip e descompactar lá
+
+### Passo 3: Primeiro Admin
+1. Acesse o site e crie sua conta
+2. No Supabase > Table Editor > users
+3. Mude seu ole de member para dmin
+
+## ✅ Pronto!
+Seu sistema está no ar. Consulte o MANUAL_INSTALACAO.md para detalhes completos.
+
+---
+Pacote gerado em: 14/12/2025 18:08
